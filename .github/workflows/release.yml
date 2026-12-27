@@ -185,7 +185,7 @@ jobs:
           fi
 
       - name: Create GitHub Release
-        if: steps.version.outputs.should_release == 'true'
+        if: steps.version.outputs.should_release == 'true' && steps.release_check.outputs.exists != 'true'
         uses: softprops/action-gh-release@v2
         env:
           GITHUB_TOKEN: ${{ secrets.GH_RELEASE_TOKEN || github.token }}
@@ -197,7 +197,7 @@ jobs:
           files: release-artifacts/*.apk
 
       - name: Trigger update katalog LIGHT Repo
-        if: steps.version.outputs.should_release == 'true'
+        if: steps.version.outputs.should_release == 'true' && steps.release_check.outputs.exists != 'true'
         env:
           SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
         run: |
@@ -230,7 +230,7 @@ jobs:
         run: python3 .github/scripts/telegram_release.py
 
       - name: Send FCM Update Notification (topic app_updates)
-        if: steps.version.outputs.should_release == 'true'
+        if: steps.version.outputs.should_release == 'true' && steps.release_check.outputs.exists != 'true'
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           RELEASE_VERSION: ${{ steps.version.outputs.version }}
