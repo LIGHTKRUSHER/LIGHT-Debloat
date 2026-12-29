@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">(Các) gói có thể chọn %1$d đã nhập</string>
     <string name="debloat_msg_exported">Đã xuất cài sẵn</string>
     <string name="debloat_msg_export_empty">Chọn ứng dụng trước khi xuất cài đặt trước</string>
+    <string name="wb_pair_code_source">Mã ghép nối 6 chữ số được Android tạo trong hộp thoại Gỡ lỗi không dây, không phải bởi ứng dụng này.</string>
 </resources>

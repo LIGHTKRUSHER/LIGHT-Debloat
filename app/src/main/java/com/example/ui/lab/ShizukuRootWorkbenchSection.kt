@@ -231,6 +231,11 @@ fun ShizukuRootWorkbenchSection(
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
+                    Text(
+                        text = stringResource(R.string.wb_pair_code_source),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.primary
+                    )
                     if (!pairingSupported) {
                         Text(
                             text = stringResource(R.string.wb_pair_unsupported),
@@ -275,20 +280,8 @@ fun ShizukuRootWorkbenchSection(
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         OutlinedButton(
                             onClick = {
-                                try {
-                                    context.startActivity(
-                                        Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS).apply {
-                                            putExtra(":settings:fragment_args_key", "toggle_adb_wireless")
-                                        }
-                                    )
-                                } catch (_: Exception) {
-                                    try {
-                                        context.startActivity(
-                                            Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS)
-                                        )
-                                    } catch (_: Exception) {
-                                        onShowMessage(context.getString(R.string.wb_pair_open_dev_failed))
-                                    }
+                                if (!openWirelessDebuggingSettings(context)) {
+                                    onShowMessage(context.getString(R.string.wb_pair_open_dev_failed))
                                 }
                             },
                             enabled = pairingSupported && !labState.pairingInProgress,
@@ -612,5 +605,43 @@ fun ShizukuRootWorkbenchSection(
                 }
             }
         )
+    }
+}
+
+private fun openWirelessDebuggingSettings(context: Context): Boolean {
+    val candidates = listOf(
+        android.content.ComponentName(
+            "com.android.settings",
+            "com.android.settings.Settings\$WirelessDebuggingActivity"
+        ),
+        android.content.ComponentName(
+            "com.android.settings",
+            "com.android.settings.development.WirelessDebuggingActivity"
+        )
+    )
+    for (component in candidates) {
+        try {
+            val intent = Intent().setComponent(component)
+            if (intent.resolveActivity(context.packageManager) != null) {
+                context.startActivity(intent)
+                return true
+            }
+        } catch (_: Exception) {
+        }
+    }
+    return try {
+        context.startActivity(
+            Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS).apply {
+                putExtra(":settings:fragment_args_key", "toggle_adb_wireless")
+            }
+        )
+        true
+    } catch (_: Exception) {
+        try {
+            context.startActivity(Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS))
+            true
+        } catch (_: Exception) {
+            false
+        }
     }
 }

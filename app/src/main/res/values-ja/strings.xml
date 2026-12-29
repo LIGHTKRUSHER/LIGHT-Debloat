@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">インポートされた %1$d 選択可能パッケージ</string>
     <string name="debloat_msg_exported">プリセットがエクスポートされました</string>
     <string name="debloat_msg_export_empty">プリセットをエクスポートする前にアプリを選択してください</string>
+    <string name="wb_pair_code_source">6桁のペアリングコードは、このアプリではなく Android の「ワイヤレスデバッグ」ダイアログで生成されます。</string>
 </resources>

@@ -422,4 +422,5 @@
     <string name="sec_flag_secure_title">Blokir Tangkapan Layar (FLAG_SECURE)</string>
     <string name="sec_flag_secure_sub">Cegah screenshot dan pratinjau di layar Recent Apps</string>
     <string name="sec_integrity_title">Verifikasi SHA-256 Integritas APK</string>
+    <string name="wb_pair_code_source">Kode pairing 6 digit dibuat oleh Android di dialog Wireless Debugging, bukan oleh aplikasi ini.</string>
 </resources>

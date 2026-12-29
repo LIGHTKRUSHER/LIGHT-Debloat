@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">Na-import na %1$d (mga) mapipiling package</string>
     <string name="debloat_msg_exported">Na-export na ang preset</string>
     <string name="debloat_msg_export_empty">Pumili ng mga app bago mag-export ng preset</string>
+    <string name="wb_pair_code_source">Ang 6-digit na pairing code ay ginagawa ng Android sa dialog ng Wireless Debugging, hindi ng app na ito.</string>
 </resources>

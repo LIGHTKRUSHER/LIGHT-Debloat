@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">Pacote(s) selecionável(s) %1$d importado(s)</string>
     <string name="debloat_msg_exported">Predefinição exportada</string>
     <string name="debloat_msg_export_empty">Selecione aplicativos antes de exportar uma predefinição</string>
+    <string name="wb_pair_code_source">O código de pareamento de 6 dígitos é gerado pelo Android na caixa de diálogo Depuração sem fio, não por este app.</string>
 </resources>

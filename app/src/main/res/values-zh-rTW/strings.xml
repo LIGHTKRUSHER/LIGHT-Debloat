@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">進口%1$d可選包</string>
     <string name="debloat_msg_exported">導出預設</string>
     <string name="debloat_msg_export_empty">導出預設之前選擇應用程式</string>
+    <string name="wb_pair_code_source">6 位配對碼由 Android 在「無線偵錯」對話框中產生，並非由本應用程式產生。</string>
 </resources>

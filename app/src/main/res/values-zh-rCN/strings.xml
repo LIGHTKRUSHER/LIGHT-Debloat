@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">进口%1$d可选包</string>
     <string name="debloat_msg_exported">导出预设</string>
     <string name="debloat_msg_export_empty">导出预设之前选择应用程序</string>
+    <string name="wb_pair_code_source">6 位配对码由 Android 在“无线调试”对话框中生成，并非由本应用生成。</string>
 </resources>

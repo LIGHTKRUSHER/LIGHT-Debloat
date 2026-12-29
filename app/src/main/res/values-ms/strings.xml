@@ -491,4 +491,5 @@
     <string name="debloat_msg_imported">Pakej boleh pilih %1$d yang diimport</string>
     <string name="debloat_msg_exported">Pratetap dieksport</string>
     <string name="debloat_msg_export_empty">Pilih apl sebelum mengeksport pratetap</string>
+    <string name="wb_pair_code_source">Kod padanan 6 digit dijana oleh Android dalam dialog Penyahpepijatan Wayarles, bukan oleh apl ini.</string>
 </resources>
