@@ -160,7 +160,7 @@ jobs:
           ### Highlights
           - **Command Center**: Live device/SoC status bar, instant tool search, privilege bridge pill (\`Standard\` / \`Shizuku\` / \`Root\`), quick chips, preset runners with Dry-Run preview, and editable Pinned Favorites.
           - **Daily & Field**: Optic Studio (Torch, Strobe, SOS/Morse, Screen Softbox), Precision Sensors + Ambient Sound dB Meter + Interval Stopwatch, Field Utilities (Ruler, Tone Gen, Converter), and Offline Privacy Vault (Media EXIF Scrubber, CleanLink & QR, TOTP 2FA, AES-256-GCM).
-          - **System & Lab**: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, and **Shizuku / Root Workbench** (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions).
+          - **System & Lab**: Live Battery/RAM/Display telemetry, OLED Uniformity Tester, CPU cluster clocks, TCP Ping Lab, App Permission Auditor, **Shizuku / Root Workbench** (animation tuner, cache trim, logcat/dumpsys, app manager, CPU governor & power actions), and **Debloater & App Manager** (real app icons, UAD risk labels, critical-package protection, safe presets, export/import, history, restore-all, OEM disable fallback, health check).
           - **Security Center**: 3 theme modes (\`OLED Black\`, \`Obsidian\`, \`Light\`), Biometric/PIN lock, Demo Privacy Mask, \`FLAG_SECURE\` screenshot guard, and APK + Signing Certificate SHA-256 verification.
 
           ### Recent Changes

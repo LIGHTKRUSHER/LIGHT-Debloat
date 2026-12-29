@@ -8,6 +8,9 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Color
 import android.net.Uri
 import android.os.Build
 import androidx.core.app.NotificationCompat
@@ -106,6 +109,9 @@ object UpdateNotificationHelper {
         return pendingActivityIntent(context, createMainIntent(context))
     }
 
+    fun appIconBitmap(context: Context): Bitmap? =
+        runCatching { BitmapFactory.decodeResource(context.resources, R.drawable.ic_app_icon) }.getOrNull()
+
     fun showUpdateNotification(
         context: Context,
         title: String,
@@ -117,7 +123,9 @@ object UpdateNotificationHelper {
 
         val pendingIntent = createPendingIntent(context, releaseUrl)
         val builder = NotificationCompat.Builder(context, CHANNEL_ID)
-            .setSmallIcon(android.R.drawable.stat_sys_download_done)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setLargeIcon(appIconBitmap(context))
+            .setColor(Color.parseColor("#00E676"))
             .setContentTitle(title)
             .setContentText(body)
             .setStyle(NotificationCompat.BigTextStyle().bigText(body))

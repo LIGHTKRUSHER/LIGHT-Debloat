@@ -65,6 +65,7 @@ fun SystemLabHubScreen(
     onSelectSubTab: (LabSubTab) -> Unit,
     systemViewModel: SystemViewModel,
     labViewModel: SystemLabViewModel,
+    debloatViewModel: DebloatViewModel,
     updateState: UpdateUiState,
     privilegeState: PrivilegeState,
     demoMaskEnabled: Boolean,
@@ -109,6 +110,11 @@ fun SystemLabHubScreen(
                 onClick = { onSelectSubTab(LabSubTab.SHIZUKU_ROOT) },
                 text = { Text(stringResource(R.string.subtab_shizuku_root)) }
             )
+            Tab(
+                selected = selectedSubTab == LabSubTab.DEBLOATER,
+                onClick = { onSelectSubTab(LabSubTab.DEBLOATER) },
+                text = { Text(stringResource(R.string.subtab_debloater)) }
+            )
         }
 
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
@@ -152,6 +158,14 @@ fun SystemLabHubScreen(
                             onShowMessage = onShowMessage
                         )
                     }
+                }
+                LabSubTab.DEBLOATER -> {
+                    DebloaterSection(
+                        privilege = privilegeState,
+                        viewModel = debloatViewModel,
+                        onRequestShizuku = onRequestShizuku,
+                        onShowMessage = onShowMessage
+                    )
                 }
             }
         }

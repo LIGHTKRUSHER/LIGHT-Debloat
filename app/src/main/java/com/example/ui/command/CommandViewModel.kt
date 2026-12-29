@@ -35,7 +35,8 @@ enum class DailySubTab {
 enum class LabSubTab {
     TELEMETRY,
     HARDWARE_NET,
-    SHIZUKU_ROOT
+    SHIZUKU_ROOT,
+    DEBLOATER
 }
 
 data class ToolCatalogItem(
@@ -78,6 +79,7 @@ class CommandViewModel(application: Application) : AndroidViewModel(application)
         ToolCatalogItem("system_telemetry", R.string.tool_telemetry_title, R.string.tool_telemetry_sub, AppMainTab.SYSTEM_LAB, labSubTab = LabSubTab.TELEMETRY),
         ToolCatalogItem("oled_net_lab", R.string.tool_lab_title, R.string.tool_lab_sub, AppMainTab.SYSTEM_LAB, labSubTab = LabSubTab.HARDWARE_NET),
         ToolCatalogItem("shizuku_root", R.string.tool_workbench_title, R.string.tool_workbench_sub, AppMainTab.SYSTEM_LAB, labSubTab = LabSubTab.SHIZUKU_ROOT),
+        ToolCatalogItem("debloater", R.string.tool_debloater_title, R.string.tool_debloater_sub, AppMainTab.SYSTEM_LAB, labSubTab = LabSubTab.DEBLOATER),
         ToolCatalogItem("security_hardening", R.string.tool_security_title, R.string.tool_security_sub, AppMainTab.SECURITY)
     )
 

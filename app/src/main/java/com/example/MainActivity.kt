@@ -2,6 +2,8 @@ package com.example
 
 import android.Manifest
 import android.content.Intent
+import android.media.AudioAttributes
+import android.media.MediaPlayer
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -12,8 +14,12 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -46,6 +52,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CenterAlignedTopAppBar
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -65,6 +72,7 @@ import androidx.compose.material3.windowsizeclass.ExperimentalMaterial3WindowSiz
 import androidx.compose.material3.windowsizeclass.WindowWidthSizeClass
 import androidx.compose.material3.windowsizeclass.calculateWindowSizeClass
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -74,11 +82,13 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -103,6 +113,7 @@ import com.example.ui.command.DailySubTab
 import com.example.ui.command.LabSubTab
 import com.example.ui.daily.DailyFieldHubScreen
 import com.example.ui.daily.DailyFieldViewModel
+import com.example.ui.lab.DebloatViewModel
 import com.example.ui.lab.SystemLabHubScreen
 import com.example.ui.lab.SystemLabViewModel
 import com.example.ui.light.LightMode
@@ -115,6 +126,7 @@ import com.example.ui.theme.LightMultitoolTheme
 import com.example.ui.theme.LocalInstrumentColors
 import com.example.ui.tools.ToolsViewModel
 import com.example.ui.update.UpdateViewModel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.serialization.Serializable
 
@@ -172,17 +184,89 @@ class MainActivity : FragmentActivity() {
             }
 
             LightMultitoolTheme(themeMode = commandState.themeMode) {
-                if (commandState.isAppLocked) {
-                    BiometricLockGate(
-                        activity = this@MainActivity,
-                        onUnlocked = commandViewModel::unlockApp
-                    )
-                } else {
-                    LightMultitoolApp(
-                        widthSizeClass = windowSizeClass.widthSizeClass,
-                        commandViewModel = commandViewModel
-                    )
+                var showSplash by rememberSaveable { mutableStateOf(true) }
+                Box(modifier = Modifier.fillMaxSize()) {
+                    if (commandState.isAppLocked) {
+                        BiometricLockGate(
+                            activity = this@MainActivity,
+                            onUnlocked = commandViewModel::unlockApp
+                        )
+                    } else {
+                        LightMultitoolApp(
+                            widthSizeClass = windowSizeClass.widthSizeClass,
+                            commandViewModel = commandViewModel
+                        )
+                    }
+                    if (showSplash) {
+                        SplashLoadingScreen(onFinished = { showSplash = false })
+                    }
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SplashLoadingScreen(onFinished: () -> Unit) {
+    val context = LocalContext.current
+    val instrument = LocalInstrumentColors.current
+    var visible by remember { mutableStateOf(true) }
+    val mediaPlayer = remember {
+        runCatching {
+            MediaPlayer.create(context, R.raw.light_laugh_reverb_sting)?.apply {
+                setAudioAttributes(
+                    AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_MEDIA)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                        .build()
+                )
+                setVolume(0.9f, 0.9f)
+                start()
+            }
+        }.getOrNull()
+    }
+    DisposableEffect(Unit) {
+        onDispose {
+            runCatching { mediaPlayer?.stop() }
+            runCatching { mediaPlayer?.release() }
+        }
+    }
+    LaunchedEffect(Unit) {
+        delay(2100L)
+        runCatching { mediaPlayer?.stop() }
+        visible = false
+        delay(380L)
+        onFinished()
+    }
+    AnimatedVisibility(visible = visible, exit = fadeOut(tween(350))) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background),
+            contentAlignment = Alignment.Center
+        ) {
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                Image(
+                    painter = painterResource(R.drawable.ic_launcher_art_1797436613403),
+                    contentDescription = null,
+                    modifier = Modifier
+                        .size(84.dp)
+                        .clip(RoundedCornerShape(20.dp))
+                )
+                CircularProgressIndicator(color = instrument.emeraldLock, strokeWidth = 3.dp)
+                Text(
+                    text = stringResource(R.string.splash_loading_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = stringResource(R.string.splash_loading_status),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
             }
         }
     }
@@ -286,6 +370,7 @@ private fun LightMultitoolApp(
     val systemViewModel: SystemViewModel = viewModel()
     val dailyFieldViewModel: DailyFieldViewModel = viewModel()
     val systemLabViewModel: SystemLabViewModel = viewModel()
+    val debloatViewModel: DebloatViewModel = viewModel()
     val updateViewModel: UpdateViewModel = viewModel()
 
     val commandState by commandViewModel.uiState.collectAsStateWithLifecycle()
@@ -305,6 +390,7 @@ private fun LightMultitoolApp(
 
     LaunchedEffect(Unit) {
         systemLabViewModel.attachPrivilegeManager(commandViewModel.privilegeManager)
+        debloatViewModel.attachPrivilegeManager(commandViewModel.privilegeManager)
         systemViewModel.startMonitoring()
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU && !updateState.hasNotificationPermission) {
             notifPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
@@ -572,6 +658,7 @@ private fun LightMultitoolApp(
                                 onSelectSubTab = { selectedLabSubTab = it },
                                 systemViewModel = systemViewModel,
                                 labViewModel = systemLabViewModel,
+                                debloatViewModel = debloatViewModel,
                                 updateState = updateState,
                                 privilegeState = commandState.privilege,
                                 demoMaskEnabled = commandState.demoMaskEnabled,
