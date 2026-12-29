@@ -38,7 +38,7 @@ sealed interface UpdateCheckResult {
 
 object AppUpdateChecker {
     private const val LATEST_RELEASE_URL =
-        "https://api.github.com/repos/LIGHTKRUSHER/LIGHT-Multitool/releases/latest"
+        "https://api.github.com/repos/LIGHTKRUSHER/LIGHT-Debloat/releases/latest"
 
     private val json = Json { ignoreUnknownKeys = true }
 
@@ -50,7 +50,7 @@ object AppUpdateChecker {
                 connectTimeout = 8000
                 readTimeout = 8000
                 setRequestProperty("Accept", "application/vnd.github+json")
-                setRequestProperty("User-Agent", "LIGHT-Multitool-Android/${BuildConfig.VERSION_NAME}")
+                setRequestProperty("User-Agent", "LIGHT-Debloat-Android/${BuildConfig.VERSION_NAME}")
             }
 
             val code = connection.responseCode

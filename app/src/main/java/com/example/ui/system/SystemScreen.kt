@@ -104,7 +104,7 @@ fun SystemScreen(
                     onClick = {
                         val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
                         clipboard?.setPrimaryClip(
-                            ClipData.newPlainText("LIGHT Multitool Report", viewModel.buildPlainTextReport())
+                            ClipData.newPlainText("LIGHT Debloat Report", viewModel.buildPlainTextReport())
                         )
                         onShowMessage(copiedMsg)
                     },

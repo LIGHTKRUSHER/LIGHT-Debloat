@@ -26,5 +26,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LIGHT Multitool"
+rootProject.name = "LIGHT Debloat"
 include(":app")

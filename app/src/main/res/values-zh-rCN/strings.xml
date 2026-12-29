@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">轻型多功能工具</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">光</string>
     <string name="nav_sensors">传感器</string>
     <string name="nav_tools">工具</string>
@@ -207,9 +207,9 @@
     <string name="report_storage">存储：%1$s / %2$s</string>
     <string name="report_sensors">硬件传感器（%1$d）：</string>
     <string name="update_channel_name">应用程序更新</string>
-    <string name="update_channel_desc">当新的 LIGHT Multitool APK 版本可用时的通知</string>
+    <string name="update_channel_desc">当新的 LIGHT Debloat APK 版本可用时的通知</string>
     <string name="update_notif_title">可用更新：v%1$s</string>
-    <string name="update_notif_body">新版本的 LIGHT Multitool 已准备好从 GitHub Releases 下载。</string>
+    <string name="update_notif_body">新版本的 LIGHT Debloat 已准备好从 GitHub Releases 下载。</string>
     <string name="update_banner_title">新版本 v%1$s 现已上市</string>
     <string name="update_banner_current">安装：v%1$s</string>
     <string name="update_action_download">下载APK</string>
@@ -228,7 +228,7 @@
     <string name="nav_daily_field">每日</string>
     <string name="nav_system_lab">系统</string>
     <string name="nav_security">安全性</string>
-    <string name="lock_screen_title">轻型多功能工具锁定</string>
+    <string name="lock_screen_title">LIGHT Debloat 已锁定</string>
     <string name="lock_screen_subtitle">使用生物识别或设备 PIN 进行身份验证以访问您的工具</string>
     <string name="lock_screen_button">解锁应用程序</string>
     <string name="cmd_title">指挥中心</string>
@@ -396,7 +396,7 @@
     <string name="sec_flag_secure_title">块屏幕截图（FLAG_SECURE）</string>
     <string name="sec_flag_secure_sub">防止屏幕截图和最近预览缩略图</string>
     <string name="sec_integrity_title">APK 自我完整性 SHA-256</string>
-    <string name="splash_loading_title">轻型多功能工具</string>
+    <string name="splash_loading_title">LIGHT Debloat</string>
     <string name="splash_loading_status">正在初始化命令桥...</string>
     <string name="subtab_debloater">消肿器</string>
     <string name="tool_debloater_title">消肿器</string>

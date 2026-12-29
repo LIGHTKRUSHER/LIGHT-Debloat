@@ -36,7 +36,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
           GH_TOKEN: ${{ github.token }}
-          APP_NAME: LIGHT Multitool
+          APP_NAME: LIGHT Debloat
           RELEASE_TAG: ${{ inputs.tag }}
           REPO_SLUG: ${{ github.repository }}
           APK_GLOB: release-assets/*.apk

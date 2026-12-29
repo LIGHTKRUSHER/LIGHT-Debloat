@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LIGHT マルチツール</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">ライト</string>
     <string name="nav_sensors">センサー</string>
     <string name="nav_tools">ツール</string>
@@ -207,9 +207,9 @@
     <string name="report_storage">ストレージ: %1$s / %2$s</string>
     <string name="report_sensors">ハードウェア センサー (%1$d):</string>
     <string name="update_channel_name">アプリのアップデート</string>
-    <string name="update_channel_desc">新しい LIGHT Multitool APK リリースが利用可能になったときの通知</string>
+    <string name="update_channel_desc">新しい LIGHT Debloat APK リリースが利用可能になったときの通知</string>
     <string name="update_notif_title">利用可能なアップデート: v%1$s</string>
-    <string name="update_notif_body">LIGHT Multitool の新しいバージョンが GitHub Releases からダウンロードできるようになりました。</string>
+    <string name="update_notif_body">LIGHT Debloat の新しいバージョンが GitHub Releases からダウンロードできるようになりました。</string>
     <string name="update_banner_title">新しいリリース v%1$s が利用可能になりました</string>
     <string name="update_banner_current">インストール済み: v%1$s</string>
     <string name="update_action_download">APKをダウンロード</string>
@@ -228,7 +228,7 @@
     <string name="nav_daily_field">毎日</string>
     <string name="nav_system_lab">システム</string>
     <string name="nav_security">セキュリティ</string>
-    <string name="lock_screen_title">LIGHT マルチツールがロックされました</string>
+    <string name="lock_screen_title">LIGHT Debloat がロックされました</string>
     <string name="lock_screen_subtitle">生体認証またはデバイスの PIN で認証してツールにアクセスします</string>
     <string name="lock_screen_button">アプリのロックを解除する</string>
     <string name="cmd_title">コマンドセンター</string>
@@ -396,7 +396,7 @@
     <string name="sec_flag_secure_title">スクリーンショットのブロック (FLAG_SECURE)</string>
     <string name="sec_flag_secure_sub">スクリーンショットと最近のプレビューのサムネイルを防止する</string>
     <string name="sec_integrity_title">APK 自己整合性 SHA-256</string>
-    <string name="splash_loading_title">LIGHT マルチツール</string>
+    <string name="splash_loading_title">LIGHT Debloat</string>
     <string name="splash_loading_status">コマンドブリッジを初期化しています…</string>
     <string name="subtab_debloater">デブローター</string>
     <string name="tool_debloater_title">デブローター</string>

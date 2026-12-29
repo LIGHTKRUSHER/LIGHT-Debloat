@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Dụng cụ đa năng LIGHT</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">Ánh sáng</string>
     <string name="nav_sensors">Cảm biến</string>
     <string name="nav_tools">Công cụ</string>
@@ -209,7 +209,7 @@
     <string name="update_channel_name">Cập nhật ứng dụng</string>
     <string name="update_channel_desc">Thông báo khi có bản phát hành APK Multitool LIGHT mới</string>
     <string name="update_notif_title">Đã có bản cập nhật: v%1$s</string>
-    <string name="update_notif_body">Phiên bản mới của LIGHT Multitool đã sẵn sàng để tải xuống từ GitHub Releases.</string>
+    <string name="update_notif_body">Phiên bản mới của LIGHT Debloat đã sẵn sàng để tải xuống từ GitHub Releases.</string>
     <string name="update_banner_title">Đã có bản phát hành mới v%1$s</string>
     <string name="update_banner_current">Đã cài đặt: v%1$s</string>
     <string name="update_action_download">Tải xuống APK</string>
@@ -228,7 +228,7 @@
     <string name="nav_daily_field">hàng ngày</string>
     <string name="nav_system_lab">Hệ thống</string>
     <string name="nav_security">Bảo mật</string>
-    <string name="lock_screen_title">LIGHT Multitool đã khóa</string>
+    <string name="lock_screen_title">LIGHT Debloat đã khóa</string>
     <string name="lock_screen_subtitle">Xác thực bằng sinh trắc học hoặc mã PIN thiết bị để truy cập các công cụ của bạn</string>
     <string name="lock_screen_button">Mở khóa ứng dụng</string>
     <string name="cmd_title">TRUNG TÂM ĐIỀU HÀNH</string>
@@ -396,7 +396,7 @@
     <string name="sec_flag_secure_title">Chặn ảnh chụp màn hình (FLAG_SECURE)</string>
     <string name="sec_flag_secure_sub">Ngăn ảnh chụp màn hình và hình thu nhỏ xem trước gần đây</string>
     <string name="sec_integrity_title">APK Tự liêm chính SHA-256</string>
-    <string name="splash_loading_title">Dụng cụ đa năng LIGHT</string>
+    <string name="splash_loading_title">LIGHT Debloat</string>
     <string name="splash_loading_status">Đang khởi tạo cầu lệnh…</string>
     <string name="subtab_debloater">Trình gỡ lỗi</string>
     <string name="tool_debloater_title">Trình gỡ lỗi</string>

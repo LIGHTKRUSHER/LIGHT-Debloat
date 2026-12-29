@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">LIGHT Multitool</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">Light</string>
     <string name="nav_sensors">Sensors</string>
     <string name="nav_tools">Tools</string>
@@ -209,7 +209,7 @@
     <string name="sensor_step_detector">Step Detector</string>
     <string name="sensor_generic">Sensor #%1$d</string>
 
-    <string name="report_header">=== LIGHT Multitool Diagnostic Report ===</string>
+    <string name="report_header">=== LIGHT Debloat Diagnostic Report ===</string>
     <string name="report_device">Device: %1$s (%2$s / %3$s)</string>
     <string name="report_os">OS: %1$s (API %2$d) | Patch: %3$s</string>
     <string name="report_cpu">CPU: %1$d cores | ABIs: %2$s</string>
@@ -222,9 +222,9 @@
 
     <!-- App Updates & Notifications -->
     <string name="update_channel_name">App Updates</string>
-    <string name="update_channel_desc">Notifications when a new LIGHT Multitool APK release is available</string>
+    <string name="update_channel_desc">Notifications when a new LIGHT Debloat APK release is available</string>
     <string name="update_notif_title">Update Available: v%1$s</string>
-    <string name="update_notif_body">A new version of LIGHT Multitool is ready to download from GitHub Releases.</string>
+    <string name="update_notif_body">A new version of LIGHT Debloat is ready to download from GitHub Releases.</string>
     <string name="update_banner_title">New Release v%1$s Available</string>
     <string name="update_banner_current">Installed: v%1$s</string>
     <string name="update_action_download">Download APK</string>
@@ -245,7 +245,7 @@
     <string name="nav_daily_field">Daily</string>
     <string name="nav_system_lab">System</string>
     <string name="nav_security">Security</string>
-    <string name="lock_screen_title">LIGHT Multitool Locked</string>
+    <string name="lock_screen_title">LIGHT Debloat Locked</string>
     <string name="lock_screen_subtitle">Authenticate with biometrics or device PIN to access your tools</string>
     <string name="lock_screen_button">Unlock App</string>
 

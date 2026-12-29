@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Multitool RINGAN</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">Cahaya</string>
     <string name="nav_sensors">Penderia</string>
     <string name="nav_tools">Alatan</string>
@@ -209,7 +209,7 @@
     <string name="update_channel_name">Kemas Kini Apl</string>
     <string name="update_channel_desc">Pemberitahuan apabila keluaran APK Multitool LIGHT baharu tersedia</string>
     <string name="update_notif_title">Kemas Kini Tersedia: v%1$s</string>
-    <string name="update_notif_body">Versi baharu LIGHT Multitool sedia untuk dimuat turun daripada Keluaran GitHub.</string>
+    <string name="update_notif_body">Versi baharu LIGHT Debloat sedia untuk dimuat turun daripada Keluaran GitHub.</string>
     <string name="update_banner_title">Keluaran Baharu v%1$s Tersedia</string>
     <string name="update_banner_current">Dipasang: v%1$s</string>
     <string name="update_action_download">Muat turun APK</string>
@@ -228,7 +228,7 @@
     <string name="nav_daily_field">Setiap hari</string>
     <string name="nav_system_lab">Sistem</string>
     <string name="nav_security">Keselamatan</string>
-    <string name="lock_screen_title">LIGHT Multitool Dikunci</string>
+    <string name="lock_screen_title">LIGHT Debloat Dikunci</string>
     <string name="lock_screen_subtitle">Sahkan dengan biometrik atau PIN peranti untuk mengakses alatan anda</string>
     <string name="lock_screen_button">Buka kunci Apl</string>
     <string name="cmd_title">PUSAT PERINTAH</string>
@@ -396,7 +396,7 @@
     <string name="sec_flag_secure_title">Sekat Tangkapan Skrin (FLAG_SECURE)</string>
     <string name="sec_flag_secure_sub">Cegah tangkapan skrin dan lakaran kecil pratonton terkini</string>
     <string name="sec_integrity_title">APK Integriti Diri SHA-256</string>
-    <string name="splash_loading_title">Multitool RINGAN</string>
+    <string name="splash_loading_title">LIGHT Debloat</string>
     <string name="splash_loading_status">Memulakan jambatan arahan…</string>
     <string name="subtab_debloater">Debloater</string>
     <string name="tool_debloater_title">Debloater</string>

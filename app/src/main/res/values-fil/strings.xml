@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LIGHT Multitool</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">Liwanag</string>
     <string name="nav_sensors">Mga sensor</string>
     <string name="nav_tools">Mga gamit</string>
@@ -196,7 +196,7 @@
     <string name="sensor_step_counter">Step Counter</string>
     <string name="sensor_step_detector">Step Detector</string>
     <string name="sensor_generic">Sensor #%1$d</string>
-    <string name="report_header">=== LIGHT Multitool Diagnostic Report ===</string>
+    <string name="report_header">=== LIGHT Debloat Diagnostic Report ===</string>
     <string name="report_device">Device: %1$s (%2$s / %3$s)</string>
     <string name="report_os">OS: %1$s (API %2$d) | Patch: %3$s</string>
     <string name="report_cpu">CPU: %1$d core | Mga ABI: %2$s</string>
@@ -207,9 +207,9 @@
     <string name="report_storage">Imbakan: %1$s / %2$s</string>
     <string name="report_sensors">Mga Sensor ng Hardware (%1$d):</string>
     <string name="update_channel_name">Mga Update sa App</string>
-    <string name="update_channel_desc">Mga notification kapag may available na bagong LIGHT Multitool APK na release</string>
+    <string name="update_channel_desc">Mga notification kapag may available na bagong LIGHT Debloat APK na release</string>
     <string name="update_notif_title">Available ang Update: v%1$s</string>
-    <string name="update_notif_body">Isang bagong bersyon ng LIGHT Multitool ang handang i-download mula sa GitHub Releases.</string>
+    <string name="update_notif_body">Isang bagong bersyon ng LIGHT Debloat ang handang i-download mula sa GitHub Releases.</string>
     <string name="update_banner_title">Bagong Release v%1$s Available</string>
     <string name="update_banner_current">Naka-install: v%1$s</string>
     <string name="update_action_download">Mag-download ng APK</string>
@@ -228,7 +228,7 @@
     <string name="nav_daily_field">Araw-araw</string>
     <string name="nav_system_lab">Sistema</string>
     <string name="nav_security">Seguridad</string>
-    <string name="lock_screen_title">LIGHT Multitool Naka-lock</string>
+    <string name="lock_screen_title">Naka-lock ang LIGHT Debloat</string>
     <string name="lock_screen_subtitle">Magpatotoo gamit ang biometrics o PIN ng device para ma-access ang iyong mga tool</string>
     <string name="lock_screen_button">I-unlock ang App</string>
     <string name="cmd_title">COMMAND CENTER</string>
@@ -396,7 +396,7 @@
     <string name="sec_flag_secure_title">I-block ang Mga Screenshot (FLAG_SECURE)</string>
     <string name="sec_flag_secure_sub">Pigilan ang mga screenshot at kamakailang preview na mga thumbnail</string>
     <string name="sec_integrity_title">APK Self-Integrity SHA-256</string>
-    <string name="splash_loading_title">LIGHT Multitool</string>
+    <string name="splash_loading_title">LIGHT Debloat</string>
     <string name="splash_loading_status">Sinisimulan ang command bridge...</string>
     <string name="subtab_debloater">Debloater</string>
     <string name="tool_debloater_title">Debloater</string>

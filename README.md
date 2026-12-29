@@ -1,6 +1,6 @@
-# LIGHT Multitool (Android)
+# LIGHT Debloat (Android)
 
-An all-in-one native Android Command Center, field multitool, privacy vault, and Shizuku/Root workbench built with Kotlin and Jetpack Compose (Material 3).
+A safe native Android debloater and app manager with UAD-ng risk intelligence, built on the LIGHT Multitool shell (Command Center, field tools, privacy vault, and Shizuku/Root workbench) with Kotlin and Jetpack Compose (Material 3). The package ID stays `com.lightkrusher.vanguard` so existing Multitool installs update in place.
 
 ## Features & Functions
 - **Debloater & App Manager**: Lists installed, disabled, and uninstalled apps with real launcher icons, search, and risk labels from the community Universal Android Debloater (UAD) list (fetched online and cached, with a built-in fallback). Supports safe `pm uninstall --user 0`, `pm disable-user`, re-enable, restore, and force-stop, with protected critical-package blocking (SystemUI, Settings, launcher, active keyboard, Play Services, Shizuku/AxManager bridge, and this app), dependency warnings, one-tap Safe/Aggressive presets, JSON preset export/import, batch progress, action history, restore-all, and a post-action health check. OEM-blocked uninstalls automatically offer the disable fallback.

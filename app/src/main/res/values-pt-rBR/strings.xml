@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Multiferramenta LEVE</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">Luz</string>
     <string name="nav_sensors">Sensores</string>
     <string name="nav_tools">Ferramentas</string>
@@ -207,9 +207,9 @@
     <string name="report_storage">Armazenamento: %1$s/%2$s</string>
     <string name="report_sensors">Sensores de hardware (%1$d):</string>
     <string name="update_channel_name">Atualizações de aplicativos</string>
-    <string name="update_channel_desc">Notificações quando uma nova versão do APK LIGHT Multitool estiver disponível</string>
+    <string name="update_channel_desc">Notificações quando uma nova versão do APK LIGHT Debloat estiver disponível</string>
     <string name="update_notif_title">Atualização disponível: v%1$s</string>
-    <string name="update_notif_body">Uma nova versão do LIGHT Multitool está pronta para download em GitHub Releases.</string>
+    <string name="update_notif_body">Uma nova versão do LIGHT Debloat está pronta para download em GitHub Releases.</string>
     <string name="update_banner_title">Nova versão v%1$s disponível</string>
     <string name="update_banner_current">Instalado: v%1$s</string>
     <string name="update_action_download">Baixar APK</string>
@@ -228,7 +228,7 @@
     <string name="nav_daily_field">Diariamente</string>
     <string name="nav_system_lab">Sistema</string>
     <string name="nav_security">Segurança</string>
-    <string name="lock_screen_title">Multiferramenta LIGHT bloqueada</string>
+    <string name="lock_screen_title">LIGHT Debloat bloqueada</string>
     <string name="lock_screen_subtitle">Autentique com biometria ou PIN do dispositivo para acessar suas ferramentas</string>
     <string name="lock_screen_button">Desbloquear aplicativo</string>
     <string name="cmd_title">CENTRO DE COMANDO</string>
@@ -396,7 +396,7 @@
     <string name="sec_flag_secure_title">Bloquear capturas de tela (FLAG_SECURE)</string>
     <string name="sec_flag_secure_sub">Impedir capturas de tela e miniaturas de visualização recentes</string>
     <string name="sec_integrity_title">APK Auto-Integridade SHA-256</string>
-    <string name="splash_loading_title">Multiferramenta LEVE</string>
+    <string name="splash_loading_title">LIGHT Debloat</string>
     <string name="splash_loading_status">Inicializando ponte de comando…</string>
     <string name="subtab_debloater">Debloater</string>
     <string name="tool_debloater_title">Debloater</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">LIGHT Multitool</string>
+    <string name="app_name">LIGHT Debloat</string>
     <string name="nav_light">Cahaya</string>
     <string name="nav_sensors">Sensor</string>
     <string name="nav_tools">Alat</string>
@@ -209,7 +209,7 @@
     <string name="sensor_step_detector">Detektor Langkah</string>
     <string name="sensor_generic">Sensor #%1$d</string>
 
-    <string name="report_header">=== Laporan Diagnostik LIGHT Multitool ===</string>
+    <string name="report_header">=== Laporan Diagnostik LIGHT Debloat ===</string>
     <string name="report_device">Perangkat: %1$s (%2$s / %3$s)</string>
     <string name="report_os">OS: %1$s (API %2$d) | Patch: %3$s</string>
     <string name="report_cpu">CPU: %1$d core | ABI: %2$s</string>
@@ -222,9 +222,9 @@
 
     <!-- Pembaruan Aplikasi & Notifikasi -->
     <string name="update_channel_name">Pembaruan Aplikasi</string>
-    <string name="update_channel_desc">Notifikasi saat rilis APK LIGHT Multitool versi baru tersedia</string>
+    <string name="update_channel_desc">Notifikasi saat rilis APK LIGHT Debloat versi baru tersedia</string>
     <string name="update_notif_title">Pembaruan Tersedia: v%1$s</string>
-    <string name="update_notif_body">Versi terbaru LIGHT Multitool siap diunduh dari GitHub Releases.</string>
+    <string name="update_notif_body">Versi terbaru LIGHT Debloat siap diunduh dari GitHub Releases.</string>
     <string name="update_banner_title">Versi Baru v%1$s Tersedia</string>
     <string name="update_banner_current">Terpasang: v%1$s</string>
     <string name="update_action_download">Unduh APK</string>
@@ -245,7 +245,7 @@
     <string name="nav_daily_field">Harian</string>
     <string name="nav_system_lab">Sistem</string>
     <string name="nav_security">Keamanan</string>
-    <string name="lock_screen_title">LIGHT Multitool Terkunci</string>
+    <string name="lock_screen_title">LIGHT Debloat Terkunci</string>
     <string name="lock_screen_subtitle">Verifikasi biometrik atau PIN perangkat untuk membuka aplikasi</string>
     <string name="lock_screen_button">Buka Kunci</string>
 
